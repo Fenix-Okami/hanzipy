@@ -5,7 +5,7 @@ from hanzipy import __version__ as version  # noqa  # isort:skip
 DESCRIPTION = "Hanzi decomposition and dictionary"
 EXTRAS_DEV_TEST = [
     "coverage",
-    "pytest>=3.10",
+    "pytest==6.2.5",
 ]
 
 # Setting up
@@ -24,6 +24,7 @@ setup(
     extras_require={
         "dev": EXTRAS_DEV_TEST,
         "dev-test": EXTRAS_DEV_TEST,
+        "test": EXTRAS_DEV_TEST,
     },
     download_url=("https://github.com/Synkied/hanzipy/archive/%s.tar.gz" % version),
     keywords=[
