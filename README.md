@@ -32,6 +32,13 @@ http://groovy.codeplex.com/wikipage?title=cjk-decomp
 pip install hanzipy
 ```
 
+For local development and tests, install the optional dev dependencies:
+
+```bash
+python -m pip install -e ".[dev]"
+python -m pytest
+```
+
 ## How to use
 
 ### Initiate Hanzipy. Required.
