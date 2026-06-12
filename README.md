@@ -428,6 +428,10 @@ Type of decomposition levels:
 - 2 - "Radical" (decomposes character into its lowest radical components),
 - 3 - "Graphical" (decomposes into lowest forms, will be mostly strokes and small indivisable units)
 
+Some source decomposition rows use unencoded pseudo-glyph components. Those can
+still appear as `"No glyph available"` in `once` output, while `radical` and
+`graphical` output resolve known pseudo-glyphs into encoded components.
+
 ```python
 decomposition = decomposer.decompose("爱")
 print(decomposition)
@@ -435,8 +439,8 @@ print(decomposition)
 {
     "character": "爱",
     "once": ["No glyph available", "友"],
-    "radical": ["爫", "冖", "𠂇", "又"],
-    "graphical": ["爫", "冖", "𠂇", "㇇", "㇏"],
+    "radical": ["爫", "冖", "十", "又"],
+    "graphical": ["爫", "冂", "一", "丨", "㇇", "㇏"],
 }
 
 # Example of forced level decomposition
@@ -444,7 +448,7 @@ print(decomposition)
 decomposition = decomposer.decompose("爱", 2)
 print(decomposition)
 
-{"character": "爱", "components": ["爫", "冖", "𠂇", "又"]}
+{"character": "爱", "components": ["爫", "冖", "十", "又"]}
 ```
 
 #### decomposer.decompose_many(character string, type of decomposition)
@@ -459,20 +463,20 @@ print(decomposition)
     "爱": {
         "character": "爱",
         "once": ["No glyph available", "友"],
-        "radical": ["爫", "冖", "𠂇", "又"],
-        "graphical": ["爫", "冖", "𠂇", "㇇", "㇏"],
+        "radical": ["爫", "冖", "十", "又"],
+        "graphical": ["爫", "冂", "一", "丨", "㇇", "㇏"],
     },
     "橄": {
         "character": "橄",
         "once": ["木", "敢"],
-        "radical": ["木", "No glyph available", "耳", "⺙"],
-        "graphical": ["一", "丨", "八", "匚", "二", "丨", "二", "丿", "一", "乂"],
+        "radical": ["木", "匚", "耳", "⺙"],
+        "graphical": ["一", "丨", "㇒", "一", "㇗", "一", "丨", "一", "丿", "一", "㇒"],
     },
     "黃": {
         "character": "黃",
         "once": ["廿", "No glyph available"],
         "radical": ["黃"],
-        "graphical": ["卄", "一", "一", "二", "丨", "凵", "八"],
+        "graphical": ["卄", "一", "一", "一", "丨", "冂", "㇒"],
     },
 }
 ```
