@@ -5,11 +5,11 @@ from pathlib import Path
 
 from hanzipy.decomposer import HanziDecomposer
 from hanzipy.exceptions import NotAHanziCharacter
+from hanzipy.util import is_hanzi_text
 
 logging.basicConfig(level=logging.DEBUG)
 
 CURRENT_DIR = BASE_DIR = Path(__file__).parent
-CCEDICT_STARTING_LINE = 30
 
 
 class PinyinSyllable:
@@ -45,6 +45,7 @@ class HanziDictionary:
         self.word_freq = {}
         self.last_search_query = ""
         self.compute_dictionary()
+        self.load_irregular_phonetics()
 
     def compute_dictionary(self):
         logging.debug("Compiling hanzi characters dictionary...")
@@ -52,24 +53,7 @@ class HanziDictionary:
         ccedict_filepath = "{}/data/cedict_ts.u8".format(CURRENT_DIR)
 
         with open(ccedict_filepath, encoding="utf-8") as ccedict_file:
-            lines = ccedict_file.readlines()
             self.load_frequency_data()
-
-            def next_traditional_char(idx):
-                if idx < len(lines):
-                    nextcharacter = lines[idx].split(" ")
-                    nextcheck = nextcharacter[0]
-                    return nextcheck
-
-                return ""
-
-            def next_simplified_char(idx):
-                if idx < len(lines):
-                    nextcharacter = lines[idx].split(" ")
-                    nextcheck = nextcharacter[1]
-                    return nextcheck
-
-                return ""
 
             def get_elements(line):
                 openbracket = line.index("[")
@@ -91,46 +75,22 @@ class HanziDictionary:
 
                 return element
 
-            for idx, line in enumerate(lines[CCEDICT_STARTING_LINE:]):
-                hanzi_dict = [get_elements(line)]
+            for line in ccedict_file:
+                line = line.strip()
+                if not line or line.startswith("#"):
+                    continue
 
-                while hanzi_dict[0]["traditional"] == next_traditional_char(
-                    idx + 1
-                ) and hanzi_dict[0]["simplified"] == next_simplified_char(idx + 1):
-                    hanzi_dict.append(get_elements(idx + 1))
-                    idx += 1
-
-                simplified = self.dictionary_simplified.get(hanzi_dict[0]["simplified"])
-                traditional = self.dictionary_traditional.get(
-                    hanzi_dict[0]["traditional"]
-                )
-
-                if simplified:
-                    newhanzi_dict = simplified
-                    for element in hanzi_dict:
-                        newhanzi_dict.append(element)
-
-                    self.dictionary_simplified[
-                        hanzi_dict[0]["simplified"]
-                    ] = newhanzi_dict
-                elif traditional:
-                    newhanzi_dict = traditional
-
-                    for element in hanzi_dict:
-                        newhanzi_dict.append(element)
-
-                    self.dictionary_traditional[
-                        hanzi_dict[0]["traditional"]
-                    ] = newhanzi_dict
-                else:
-                    self.dictionary_simplified[hanzi_dict[0]["simplified"]] = hanzi_dict
-                    self.dictionary_traditional[
-                        hanzi_dict[0]["traditional"]
-                    ] = hanzi_dict
+                element = get_elements(line)
+                self.dictionary_simplified.setdefault(
+                    element["simplified"], []
+                ).append(element)
+                self.dictionary_traditional.setdefault(
+                    element["traditional"], []
+                ).append(element)
 
     def definition_lookup(self, word, script_type=None):
         # Not Hanzi
-        if not re.search("[\u4e00-\u9fff]", word):
+        if not is_hanzi_text(word):
             raise NotAHanziCharacter(word)
 
         try:
@@ -340,7 +300,10 @@ class HanziDictionary:
             lines = irregular_phonetics_file.readlines()
             for line in lines:
                 line = line.rstrip("\r\n")
-                splits = line.split(":")
+                if not line:
+                    continue
+
+                splits = line.split(":", 1)
                 character = splits[0]
                 pinyin = splits[1]
                 self.irregular_phonetics[character] = pinyin
@@ -365,14 +328,6 @@ class HanziDictionary:
 
         if character in self.irregular_phonetics.keys():
             return [self.irregular_phonetics[character]]
-
-        if not re.search(
-            character, r"/[㇐㇇㇚𤴓𠂇㇒㇑⺊阝㇟⺀㇓㇝𪜋⺁𠮛㇔龶㇃丆㇏⺌⺹⺆㇛㇠㇆⺧⺮龸⺈㇗龴㇕㇈㇖⺤㇎⺺䧹㇂㇉⺪㇀]"
-        ):  # noqa
-            return
-
-        if not isinstance(character, int):
-            return
 
         return
 
@@ -465,7 +420,7 @@ class HanziDictionary:
 
     def get_character_frequency(self, character):
         # Not Hanzi
-        if not re.search("[\u4e00-\u9fff]", character):
+        if not is_hanzi_text(character):
             raise NotAHanziCharacter(character)
 
         dict_entry = self.definition_lookup(character)

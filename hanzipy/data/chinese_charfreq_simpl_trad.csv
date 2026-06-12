@@ -69,7 +69,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 68,都,566108,32.4995481406,dou1/du1,"all/both (if two things are involved)/entirely (due to)each/even/already, (surname)/metropolis/capital city"
 69,三,563056,32.7170680375,san1,three/3
 70,小,552432,32.9304836688,xiao3,small/tiny/few/young
-71,军,551130,33.1433963112,1-Jun,army/military/arms
+71,军,551130,33.1433963112,jun1,army/military/arms
 72,二,549803,33.3557963067,er4,two/2
 73,无,549739,33.5681715777,wu2,-less/not to have/no/none/not/to lack/un-
 74,同,547305,33.7796065454,tong2,like/same/similar/together/alike/with
@@ -537,7 +537,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 536,推,103078,73.5817500368,tui1,push/refuse (responsibility)/shove
 537,居,102821,73.6214718643,ju1,reside
 538,列,102713,73.6611519692,lie4,to arrange/to line up/row/file/series
-539,君,102471,73.7007385847,1-Jun,monarch/lord/gentleman/ruler
+539,君,102471,73.7007385847,jun1,monarch/lord/gentleman/ruler
 540,包,102343,73.7402757512,bao1,to cover/to wrap/to hold/to include/to take charge of/package/wrapper/container/bag/to hold or embrace/bundle/packet/to contract (to or for)
 541,技,102118,73.7797259956,ji4,skill
 542,线,101498,73.8189367215,xian4,thread/string/wire/line
@@ -937,7 +937,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 936,侯,51276,84.9754197216,hou2,marquis
 937,抗,51244,84.9952163131,kang4,to resist/to fight/to defy
 938,午,51150,85.0149765904,wu3,11 a.m.-1 p.m./7th earthly branch/noon
-939,郡,51038,85.0346935999,4-Jun,canton/county/region
+939,郡,51038,85.0346935999,jun4,canton/county/region
 940,洋,51025,85.0544055873,yang2,foreign/ocean
 941,席,50885,85.0740634898,xi2,"banquet/woven mat/seat/place, woven mat"
 942,艺,50872,85.0937163701,yi4,skill/art
@@ -1035,7 +1035,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 1034,魏,44145,86.7678182709,wei4,(surname)/name of a dynasty
 1035,刀,44130,86.7848665806,dao1,knife
 1036,缺,44126,86.801913345,que1,lack/scarce/vacant post/to run short of
-1037,均,44038,86.8189261132,1-Jun,equal/even/all/uniform
+1037,均,44038,86.8189261132,jun1,equal/even/all/uniform
 1038,摇,43937,86.8358998631,yao2,shake/to rock
 1039,喝,43847,86.8528388441,he1/he4,"my goodness/to drink, shout applause"
 1040,敬,43812,86.869764304,jing4,to respect/to venerate/to salute/to offer
@@ -1413,7 +1413,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 1412,冠,24682,91.5687976637,guan1/guan4,"hat/crown/crest/cap, to head"
 1413,彻,24549,91.5782814378,che4,pervade/penetrate/pass through/thorough/penetrating
 1414,井,24537,91.5877605762,jing3,warn/well
-1415,俊,24537,91.5972397145,4-Jun,smart/eminent/handsome/talented
+1415,俊,24537,91.5972397145,jun4,smart/eminent/handsome/talented
 1416,骂,24519,91.606711899,ma4,scold/abuse
 1417,触,24457,91.6161601318,chu4,knock against/touch/to feel
 1418,订,24452,91.6256064329,ding4,"to agree/to conclude/to draw up/to subscribe to (a newspaper, etc.)/to order"
@@ -2466,7 +2466,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 2465,倡,7054,97.2289114206,chang4,initiate/instigate/introduce/lead/initiate
 2466,鹅,7037,97.2316299557,e2,goose
 2467,撸,7021,97.2343423097,lu1,
-2468,峻,7020,97.2370542774,4-Jun,steep
+2468,峻,7020,97.2370542774,jun4,steep
 2469,链,7013,97.2397635408,lian4,chain/lead or tin ore
 2470,戍,7007,97.2424704864,shu4,garrison
 2471,歉,7006,97.2451770456,qian4,apologize/deficient/to regret
@@ -2579,7 +2579,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 2578,脾,6223,97.519839106,pi2,spleen
 2579,爪,6214,97.5222396996,zhua3/zhao3,claw
 2580,戮,6198,97.5246341121,lu4,kill
-2581,钧,6195,97.5270273656,1-Jun,30 catties/great/your (hon.)
+2581,钧,6195,97.5270273656,jun1,30 catties/great/your (hon.)
 2582,馈,6177,97.5294136654,kui4,food/make a present
 2583,暇,6165,97.5317953293,xia2,leisure
 2584,杏,6156,97.5341735164,xing4,apricot
@@ -3174,7 +3174,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 3173,惫,3243,98.5620865326,bei4,exhausted
 3174,幌,3242,98.5633389826,huang3,advertising sign
 3175,肴,3241,98.5645910464,yao2,"mixed/viands, meat dishes"
-3176,骏,3238,98.5658419511,4-Jun,spirited horse
+3176,骏,3238,98.5658419511,jun4,spirited horse
 3177,渎,3238,98.5670928559,du2,ditch/trouble (some one to do)
 3178,笺,3236,98.568342988,jian1,letter/note-paper
 3179,锭,3235,98.5695927338,ding4,ingot
@@ -4117,10 +4117,10 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 4116,茗,1435,99.3722965362,ming2,Thea sinensis/young leaves of tea
 4117,蛹,1434,99.3728505193,yong3,chrysalis/pupa
 4118,槊,1434,99.3734045025,shuo4,long lance
-4119,竣,1432,99.373957713,4-Jun,complete/finish
+4119,竣,1432,99.373957713,jun4,complete/finish
 4120,骈,1431,99.3745105372,pian2,literary style
 4121,泵,1430,99.375062975,beng4,
-4122,隽,1430,99.3756154129,4-Jun,smart/eminent/talented
+4122,隽,1430,99.3756154129,jun4,smart/eminent/talented
 4123,珥,1429,99.3761674644,er3,pearl or jade earring
 4124,橙,1428,99.3767191296,cheng2,orange tree/the color orange/orange
 4125,掺,1427,99.3772704085,chan1/shan3,"mix, to grasp"
@@ -6235,7 +6235,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 6234,說,187,99.9478436847,shuo1,
 6235,栀,186,99.9479155403,zhi1,gardenia
 6236,鬈,186,99.9479873959,quan2,to curl/curled
-6237,麇,186,99.9480592514,1-Jun,hornless deer
+6237,麇,186,99.9480592514,jun1,hornless deer
 6238,稜,186,99.948131107,leng2,
 6239,髹,186,99.9482029625,xiu1,red lacquer/to lacquer
 6240,毳,186,99.9482748181,cui4,crisp/brittle/fine animal hair
@@ -6448,7 +6448,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 6447,蕞,136,99.9610396096,zui4,assemble/small
 6448,澌,136,99.9610921491,si1,drain dry/to exhaust
 6449,祲,136,99.9611446886,jin4,
-6450,捃,136,99.9611972282,4-Jun,gather/to sort
+6450,捃,136,99.9611972282,jun4,gather/to sort
 6451,騔,136,99.9612497677,ge2,
 6452,珐,135,99.961301921,fa4,enamel ware/cloisonne ware
 6453,埚,135,99.9613540742,guo1,crucible
@@ -6819,7 +6819,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 6818,蜾,74,99.9757495232,guo3,Eumenes pomiformis
 6819,運,74,99.9757781109,yun4,
 6820,糍,73,99.9758063122,ci2,
-6821,皲,73,99.9758345136,1-Jun,to chap
+6821,皲,73,99.9758345136,jun1,to chap
 6822,礽,73,99.975862715,reng2,
 6823,牾,73,99.9758909163,wu3,
 6824,瘅,73,99.9759191177,dan1/dan4,"(disease), to hate"
@@ -6839,7 +6839,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 6838,蕈,70,99.9763069832,xun4,mold/mushroom
 6839,矻,70,99.9763340256,ku1,
 6840,陧,70,99.976361068,nie4,dangerous
-6841,馂,70,99.9763881104,4-Jun,
+6841,馂,70,99.9763881104,jun4,
 6842,纔,70,99.9764151528,shan1,
 6843,铯,70,99.9764421952,se4,cesium
 6844,鯈,70,99.9764692377,tiao2,
@@ -7269,7 +7269,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 7268,犰,38,99.9850281613,qiu2,armadillo
 7269,玟,38,99.9850428415,min2/wen2,"jade-like stone, veins in jade"
 7270,翬,38,99.9850575216,hui1,
-7271,葰,38,99.9850722018,4-Jun,
+7271,葰,38,99.9850722018,jun4,
 7272,冱,38,99.985086882,hu4,congealed/frozen
 7273,踖,38,99.9851015621,ji2,
 7274,鑑,38,99.9851162423,jian4,
@@ -7321,7 +7321,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 7320,齧,36,99.9857749182,nie4,
 7321,镵,36,99.9857888258,chan2,
 7322,霣,36,99.9858027333,yun3,
-7323,麕,36,99.9858166408,1-Jun,
+7323,麕,36,99.9858166408,jun1,
 7324,聝,36,99.9858305483,guo2,
 7325,膠,36,99.9858444559,jiao1,
 7326,绤,36,99.9858583634,xi4,
@@ -7624,7 +7624,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 7623,秲,25,99.9893097479,zhi4,
 7624,穩,25,99.9893194059,wen3,
 7625,聽,25,99.9893290639,ting1,
-7626,袀,25,99.9893387219,1-Jun,
+7626,袀,25,99.9893387219,jun1,
 7627,貴,25,99.9893483799,gui4,
 7628,鄽,25,99.9893580379,chan2,
 7629,鮮,25,99.9893676959,xian1,
@@ -7872,7 +7872,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 7871,祤,19,99.9914360542,yu3,
 7872,臿,19,99.9914433943,cha1,
 7873,矝,19,99.9914507344,qin2,
-7874,箘,19,99.9914580744,4-Jun,
+7874,箘,19,99.9914580744,jun4,
 7875,糞,19,99.9914654145,fen4,
 7876,縿,19,99.9914727546,xian1,
 7877,聛,19,99.9914800947,bi3,
@@ -8091,7 +8091,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 8090,豷,15,99.9928762558,yi4,
 8091,貐,15,99.9928820506,yu3,
 8092,騻,15,99.9928878454,shuang1,
-8093,鲪,15,99.9928936402,1-Jun,
+8093,鲪,15,99.9928936402,jun1,
 8094,麗,15,99.992899435,li4,
 8095,,15,99.9929052298,,
 8096,飑,15,99.9929110246,biao1,whirlwind
@@ -8368,7 +8368,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 8367,臄,12,99.9943330692,ju1,
 8368,菂,12,99.9943377051,di4,
 8369,葌,12,99.9943423409,jian1,
-8370,覠,12,99.9943469768,1-Jun,
+8370,覠,12,99.9943469768,jun1,
 8371,親,12,99.9943516126,qin1,
 8372,訋,12,99.9943562484,diao4,
 8373,課,12,99.9943608843,ke4,
@@ -8688,7 +8688,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 8687,鐄,9,99.9956260829,huang2,
 8688,铔,9,99.9956295598,ya1,
 8689,饑,9,99.9956330367,qi2,
-8690,麏,9,99.9956365135,1-Jun,
+8690,麏,9,99.9956365135,jun1,
 8691,臺,9,99.9956399904,tai2,
 8692,蠚,9,99.9956434673,he1,
 8693,譢,9,99.9956469442,sui4,
@@ -8787,7 +8787,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 8786,颿,9,99.9959702942,fan1,
 8787,馎,9,99.9959737711,bo2,
 8788,騳,9,99.9959772479,du2,
-8789,鵕,9,99.9959807248,4-Jun,
+8789,鵕,9,99.9959807248,jun4,
 8790,,9,99.9959842017,,
 8791,瞤,9,99.9959876786,shun4,
 8792,瞮,9,99.9959911555,che4,
@@ -8890,7 +8890,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 8889,蔴,8,99.9962917126,ma2,
 8890,蝑,8,99.9962948031,xie4,
 8891,鱥,8,99.9962978937,gui4,
-8892,莙,8,99.9963009842,1-Jun,
+8892,莙,8,99.9963009842,jun1,
 8893,鮻,8,99.9963040748,suo1,
 8894,鱓,8,99.9963071654,tuo2,
 8895,鳤,8,99.9963102559,guan3,
@@ -9045,7 +9045,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 9044,趮,7,99.9967355945,zao4,
 9045,跒,7,99.9967382987,qia3,
 9046,跓,7,99.9967410029,zhu4,
-9047,軍,7,99.9967437072,1-Jun,
+9047,軍,7,99.9967437072,jun1,
 9048,邉,7,99.9967464114,bian1,
 9049,釠,7,99.9967491157,luan4,
 9050,鉄,7,99.9967518199,zhi2,
@@ -9939,7 +9939,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 9938,轑,4,99.9985238706,lao2,
 9939,銉,4,99.9985254159,yu4,
 9940,銔,4,99.9985269611,pi1,
-9941,銞,4,99.9985285064,1-Jun,
+9941,銞,4,99.9985285064,jun1,
 9942,銢,4,99.9985300517,pi3,
 9943,鋧,4,99.998531597,xian4,
 9944,鋲,4,99.9985331423,bing1,
@@ -10303,7 +10303,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 10302,鼽,3,99.9989662072,qiu2,congested nose
 10303,鴠,3,99.9989673662,dan4,
 10304,鴩,3,99.9989685251,tie3,
-10305,鵔,3,99.9989696841,4-Jun,
+10305,鵔,3,99.9989696841,jun4,
 10306,鵻,3,99.998970843,zhui1,
 10307,鶉,3,99.998972002,chun2,
 10308,鶌,3,99.998973161,jue2,
@@ -10510,7 +10510,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 10509,黇,2,99.9991837055,tian1,
 10510,,2,99.9991844781,,
 10511,眣,2,99.9991852507,die2,
-10512,碅,2,99.9991860234,1-Jun,
+10512,碅,2,99.9991860234,jun1,
 10513,磳,2,99.999186796,zeng1,
 10514,礒,2,99.9991875687,yi3,
 10515,穱,2,99.9991883413,jue2,
@@ -10533,7 +10533,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 10532,鑘,2,99.9992014762,lei2,
 10533,鑣,2,99.9992022488,biao1,
 10534,鑷,2,99.9992030215,nie4,
-10535,雋,2,99.9992037941,4-Jun,
+10535,雋,2,99.9992037941,jun4,
 10536,鞝,2,99.9992045667,zhang3,
 10537,骩,2,99.9992053394,wei3,
 10538,骾,2,99.999206112,geng3,
@@ -10834,7 +10834,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 10833,韾,2,99.9994340409,yin1,
 10834,頲,2,99.9994348136,ting3,
 10835,飄,2,99.9994355862,piao1,
-10836,餕,2,99.9994363589,4-Jun,
+10836,餕,2,99.9994363589,jun4,
 10837,餰,2,99.9994371315,jian1,
 10838,饓,2,99.9994379041,cheng1,
 10839,馽,2,99.9994386768,zhi2,
@@ -11335,7 +11335,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 11334,蕦,1,99.9997268716,xu1,
 11335,蕵,1,99.999727258,sun1,
 11336,藵,1,99.9997276443,bao3,
-11337,蜠,1,99.9997280306,4-Jun,
+11337,蜠,1,99.9997280306,jun4,
 11338,螢,1,99.9997284169,ying2,
 11339,褜,1,99.9997288032,pao2,
 11340,覊,1,99.9997291896,ji1,
@@ -11994,7 +11994,7 @@ serial_number,simplified,individual_raw_frequency,cumulative_frequency_in_percen
 11993,闘,1,99.9999814566,dou4,
 11994,阭,1,99.999981843,yan3,
 11995,阾,1,99.9999822293,ling2,
-11996,陖,1,99.9999826156,4-Jun,
+11996,陖,1,99.9999826156,jun4,
 11997,隠,1,99.9999830019,yin3,
 11998,靎,1,99.9999833882,he4,
 11999,靤,1,99.9999837746,bao4,

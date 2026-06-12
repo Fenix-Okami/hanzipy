@@ -3,9 +3,11 @@ import csv
 import json
 import logging
 import re
+import unicodedata
 from pathlib import Path
 
 from hanzipy.exceptions import NotAHanziCharacter
+from hanzipy.util import is_hanzi_text
 
 logging.basicConfig(level=logging.DEBUG)
 
@@ -116,7 +118,7 @@ class HanziDecomposer:
     def decompose_many(self, characterstring, decomposition_type=None):
         characterstring = str(characterstring)
         # Not Hanzi
-        if not re.search(u"[\u4e00-\u9fff]", characterstring):
+        if not is_hanzi_text(characterstring):
             raise NotAHanziCharacter(characterstring)
 
         decomposed_components = {}
@@ -190,28 +192,44 @@ class HanziDecomposer:
         components = self.get_components(character)
         return self.replace_numbers(components)
 
-    def radical_decomposition(self, character):
+    def radical_decomposition(self, character, seen=None):
         final_array = []
+        if seen is None:
+            seen = set()
+
         if self.is_radical(character):
             final_array.append(character)
+        elif character in seen:
+            final_array.append(character)
         else:
+            seen.add(character)
             components = self.get_components(character)
 
-            if len(components) == 2:
-                for j in range(2):
-                    final_array.extend(self.radical_decomposition(components[j]))
+            if isinstance(components, list):
+                for component in components:
+                    final_array.extend(
+                        self.radical_decomposition(component, seen.copy())
+                    )
             else:
                 final_array.append(character)
 
         return self.replace_numbers(final_array)
 
-    def graphical_decomposition(self, character):
+    def graphical_decomposition(self, character, seen=None):
         final_array = []
+        if seen is None:
+            seen = set()
 
+        if character in seen:
+            return [character]
+
+        seen.add(character)
         components = self.get_components(character)
-        if len(components) == 2:
-            for j in range(2):
-                final_array.extend(self.graphical_decomposition(components[j]))
+        if isinstance(components, list):
+            for component in components:
+                final_array.extend(
+                    self.graphical_decomposition(component, seen.copy())
+                )
 
         else:
             if not character.isdigit():
@@ -246,7 +264,6 @@ class HanziDecomposer:
         return numbers_cleared
 
     def get_characters_with_component(self, component):
-        print(self.characters_with_component.keys())
         if component in self.radicals.keys():
             components = self.find_same_meaning_radicals(component)
             characters = []
@@ -276,10 +293,13 @@ class HanziDecomposer:
     def is_radical(self, character):
         is_rad = False
 
-        if self.radicals.get(character):
+        if self.radicals.get(character) or self.is_stroke_component(character):
             is_rad = True
 
         return is_rad
+
+    def is_stroke_component(self, character):
+        return len(character) == 1 and "\u31c0" <= character <= "\u31ef"
 
     def get_components(self, character):
         if self.component_exists(character):
@@ -294,6 +314,9 @@ class HanziDecomposer:
 
     def get_radical_meaning(self, radical):
         if self.is_radical(radical):
+            if self.is_stroke_component(radical):
+                return unicodedata.name(radical).lower().replace("cjk ", "")
+
             return self.radicals[radical]
         else:
             return

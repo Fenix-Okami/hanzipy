@@ -24,8 +24,8 @@ class TestDecomposer:
         assert result == {
             "character": "是",
             "once": ["日", "𤴓"],
-            "radical": ["日", "一", "龰"],
-            "graphical": ["口", "一", "一", "龰"],
+            "radical": ["日", "一", "止"],
+            "graphical": ["冂", "一", "一", "一", "丨", "一", "丨", "一"],
         }
 
         result = hanzi_decomposer.decompose("爱")
@@ -35,8 +35,8 @@ class TestDecomposer:
         assert result == {
             "character": "爱",
             "once": ["No glyph available", "友"],
-            "radical": ["爫", "冖", "𠂇", "又"],
-            "graphical": ["爫", "冖", "𠂇", "㇇", "㇏"],
+            "radical": ["爫", "冖", "十", "又"],
+            "graphical": ["爫", "冂", "一", "丨", "㇇", "㇏"],
         }
 
     def test_decompose_decomposition_type(self, hanzi_decomposer):
@@ -57,13 +57,13 @@ class TestDecomposer:
         assert result == {
             "是": {
                 "character": "是",
-                "graphical": ["口", "一", "一", "龰"],
+                "graphical": ["冂", "一", "一", "一", "丨", "一", "丨", "一"],
                 "once": ["日", "𤴓"],
-                "radical": ["日", "一", "龰"],
+                "radical": ["日", "一", "止"],
             },
             "的": {
                 "character": "的",
-                "graphical": ["口", "一", "㇒", "㇆", "㇒", "丶"],
+                "graphical": ["冂", "一", "一", "㇒", "㇆", "㇒", "丶"],
                 "once": ["白", "勺"],
                 "radical": ["白", "勹", "丶"],
             },
@@ -78,7 +78,7 @@ class TestDecomposer:
                 "character": "平",
                 "once": ["干", "丷"],
                 "radical": ["干", "丷"],
-                "graphical": ["一", "一", "丨", "丷"],
+                "graphical": ["一", "一", "丨", "㇒"],
             },
             "仮": {
                 "character": "仮",
@@ -90,7 +90,7 @@ class TestDecomposer:
                 "character": "名",
                 "once": ["夕", "口"],
                 "radical": ["夕", "口"],
-                "graphical": ["夕", "口"],
+                "graphical": ["㇆", "㇒", "丶", "冂", "一"],
             },
         }
 
@@ -118,7 +118,7 @@ class TestDecomposer:
 
     def test_all_radicals(self, hanzi_decomposer):
         radical_filepath = "{}/data/radical_with_meanings.json".format(CURRENT_DIR)
-        with open(radical_filepath) as radicals_file:
+        with open(radical_filepath, encoding="utf-8") as radicals_file:
             radicals = json.load(radicals_file)
             for radical in radicals.keys():
                 assert hanzi_decomposer.is_radical(radical) is True
@@ -131,6 +131,9 @@ class TestDecomposer:
         # no result
         result = hanzi_decomposer.get_radical_meaning("test")
         assert result is None
+
+        result = hanzi_decomposer.get_radical_meaning("㇒")
+        assert result == "stroke p"
 
     def test_get_characters_with_component(self, hanzi_decomposer):
         # valid component and results

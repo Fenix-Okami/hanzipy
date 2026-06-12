@@ -7,8 +7,34 @@ consistency, and the test/development setup.
 
 ## Summary
 
-This branch records the audit findings only. The PyTest/dev setup fix is already
-published separately on branch `codex/add-pytest-dev-setup` and draft PR #1.
+This branch now records the audit findings and applies the concrete fixes that
+could be made without inventing new source data. The PyTest/dev setup fix is
+already published separately on branch `codex/add-pytest-dev-setup` and draft
+PR #1.
+
+Implemented in this branch:
+
+- Parse all CEDICT rows instead of skipping the first 30 lines.
+- Index every CEDICT entry under both simplified and traditional lookup keys.
+- Accept CJK Extension and Compatibility Ideograph ranges in Hanzi validation.
+- Load `irregular_phonetics.txt` during dictionary initialization.
+- Resolve one-component decomposition aliases in radical and graphical
+  decomposition.
+- Treat Unicode CJK stroke code points as terminal components with generated
+  stroke meanings.
+- Remove noisy component-index debug output.
+- Repair spreadsheet-converted `1-Jun`/`4-Jun` pinyin values in
+  `chinese_charfreq_simpl_trad.csv`.
+- Add regression tests for the fixed cases.
+
+Remaining source-data questions:
+
+- Some frequency-file pronunciations intentionally disagree with exact
+  CC-CEDICT lookup. These need a source-of-truth decision rather than a blind
+  code change.
+- The character-frequency CSV still contains one-off Private Use Area and CJK
+  Compatibility rows without decomposition/meaning data. This branch does not
+  fabricate meanings for those rows.
 
 ## Findings
 

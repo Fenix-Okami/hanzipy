@@ -4,4 +4,4 @@ class NotAHanziCharacter(Exception):
             message = f'{character} is not a Hanzi Character.'
 
         self.message = message
-        super().__init__()
+        super().__init__(message)
